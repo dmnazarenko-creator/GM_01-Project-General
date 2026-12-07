@@ -2,7 +2,7 @@
 
 <img src="../../WAS_BlueWhite.png" alt="WAS — корпоративный логотип" width="180" />
 
-> Проект: **GM_03-Project-Lamp** · Редакция **0.5 (рабочая)** · Дата: **2026-12-06**  
+> Проект: **GM_03-Project-Lamp** · Редакция **0.6 (рабочая)** · Дата: **2026-12-07**  
 > [Общие правила](../../rules.txt) · [GM1](../GM_01-Project-General/01-Technical-Requirements.md) · [GM2](../GM_02-Converter-Modbus-TKA/01-Technical-Requirements.md) · [Репозиторий проекта](https://github.com/dmnazarenko-creator/GM_03-Project-Lamp)
 
 ## 1. Уточнённая архитектура GM3
